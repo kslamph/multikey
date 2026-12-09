@@ -33,6 +33,7 @@
 		"probe.ts",
 		"pool.ts",
 		"stream.ts",
+		"lease-auth.ts",
 		"manage.ts",
 		"tui.ts",
 		"zen-contract.ts",
